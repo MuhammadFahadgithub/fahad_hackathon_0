@@ -1,0 +1,2 @@
+# Example task file
+This is a sample task that needs to be processed by the AI employee.
